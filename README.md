@@ -1,6 +1,6 @@
 # Hi, I'm Gunther 👋
 
-I'm a Product Manager on Trezor Suite at SatoshiLabs, based in Paphos, Cyprus. I used to play basketball professionally. After hours I build small local-first Mac tools, hardware desk hacks and plain-English Bitcoin apps.
+I'm a Product Manager on Trezor Suite at SatoshiLabs, based in Cyprus. I used to play basketball professionally. After hours I build small local-first Mac tools, hardware desk hacks and plain-English Bitcoin apps.
 
 ## Apps
 
